@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="680" viewBox="0 0 760 680" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="80" y="30" font-size="18" font-weight="bold" fill="#222">Casa T&#233;rrea 2 Quartos</text>
+<text x="80" y="50" font-size="12" fill="#666">Built area 80 m² · Footprint 10 x 8 m</text>
+<rect x="80" y="100" width="300" height="270" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="380" y="100" width="180" height="180" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="560" y="100" width="120" height="180" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="380" y="280" width="300" height="90" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="80" y="370" width="210" height="210" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="290" y="370" width="120" height="210" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="410" y="370" width="270" height="210" fill="#f7f4ee" stroke="#222" stroke-width="4"/>
+<rect x="80" y="100" width="600" height="480" fill="none" stroke="#111" stroke-width="7"/>
+<line x1="80" y1="190" x2="80" y2="244" stroke="#ffffff" stroke-width="10"/>
+<line x1="80" y1="190" x2="134" y2="190" stroke="#222" stroke-width="2"/>
+<path d="M 80 244 A 54 54 0 0 0 134 190" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="140" y1="100" x2="290" y2="100" stroke="#ffffff" stroke-width="10"/>
+<line x1="140" y1="97" x2="290" y2="97" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="140" y1="100" x2="290" y2="100" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="140" y1="103" x2="290" y2="103" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="380" y1="160" x2="380" y2="208" stroke="#ffffff" stroke-width="10"/>
+<line x1="380" y1="160" x2="428" y2="160" stroke="#222" stroke-width="2"/>
+<path d="M 380 208 A 48 48 0 0 0 428 160" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="440" y1="100" x2="512" y2="100" stroke="#ffffff" stroke-width="10"/>
+<line x1="440" y1="97" x2="512" y2="97" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="440" y1="100" x2="512" y2="100" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="440" y1="103" x2="512" y2="103" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="560" y1="190" x2="560" y2="238" stroke="#ffffff" stroke-width="10"/>
+<line x1="560" y1="190" x2="608" y2="190" stroke="#222" stroke-width="2"/>
+<path d="M 560 238 A 48 48 0 0 0 608 190" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="380" y1="298" x2="380" y2="352" stroke="#ffffff" stroke-width="10"/>
+<line x1="380" y1="298" x2="434" y2="298" stroke="#222" stroke-width="2"/>
+<path d="M 380 352 A 54 54 0 0 0 434 298" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="290" y1="382" x2="290" y2="430" stroke="#ffffff" stroke-width="10"/>
+<line x1="290" y1="382" x2="242" y2="382" stroke="#222" stroke-width="2"/>
+<path d="M 290 430 A 48 48 0 0 1 242 382" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="140" y1="580" x2="230" y2="580" stroke="#ffffff" stroke-width="10"/>
+<line x1="140" y1="577" x2="230" y2="577" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="140" y1="580" x2="230" y2="580" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="140" y1="583" x2="230" y2="583" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="326" y1="370" x2="368" y2="370" stroke="#ffffff" stroke-width="10"/>
+<line x1="326" y1="370" x2="326" y2="412" stroke="#222" stroke-width="2"/>
+<path d="M 368 370 A 42 42 0 0 1 326 412" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="332" y1="580" x2="368" y2="580" stroke="#ffffff" stroke-width="10"/>
+<line x1="332" y1="577" x2="368" y2="577" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="332" y1="580" x2="368" y2="580" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="332" y1="583" x2="368" y2="583" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="434" y1="370" x2="482" y2="370" stroke="#ffffff" stroke-width="10"/>
+<line x1="434" y1="370" x2="434" y2="418" stroke="#222" stroke-width="2"/>
+<path d="M 482 370 A 48 48 0 0 1 434 418" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="680" y1="430" x2="680" y2="520" stroke="#ffffff" stroke-width="10"/>
+<line x1="677" y1="430" x2="677" y2="520" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="680" y1="430" x2="680" y2="520" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="683" y1="430" x2="683" y2="520" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="230" y="231" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Sala de Estar</text>
+<text x="230" y="247" font-size="11" text-anchor="middle" fill="#555">22.5 m²</text>
+<text x="230" y="261" font-size="10" text-anchor="middle" fill="#888">5 x 4.5</text>
+<text x="470" y="186" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Cozinha</text>
+<text x="470" y="202" font-size="11" text-anchor="middle" fill="#555">9 m²</text>
+<text x="470" y="216" font-size="10" text-anchor="middle" fill="#888">3 x 3</text>
+<text x="620" y="186" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">&#193;rea de Servi&#231;o</text>
+<text x="620" y="202" font-size="11" text-anchor="middle" fill="#555">6 m²</text>
+<text x="620" y="216" font-size="10" text-anchor="middle" fill="#888">2 x 3</text>
+<text x="530" y="321" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Circula&#231;&#227;o</text>
+<text x="530" y="337" font-size="11" text-anchor="middle" fill="#555">7.5 m²</text>
+<text x="530" y="351" font-size="10" text-anchor="middle" fill="#888">5 x 1.5</text>
+<text x="185" y="471" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Quarto 1</text>
+<text x="185" y="487" font-size="11" text-anchor="middle" fill="#555">12.25 m²</text>
+<text x="185" y="501" font-size="10" text-anchor="middle" fill="#888">3.5 x 3.5</text>
+<text x="350" y="471" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Banheiro</text>
+<text x="350" y="487" font-size="11" text-anchor="middle" fill="#555">7 m²</text>
+<text x="350" y="501" font-size="10" text-anchor="middle" fill="#888">2 x 3.5</text>
+<text x="545" y="471" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Quarto 2</text>
+<text x="545" y="487" font-size="11" text-anchor="middle" fill="#555">15.75 m²</text>
+<text x="545" y="501" font-size="10" text-anchor="middle" fill="#888">4.5 x 3.5</text>
+<line x1="80" y1="70" x2="680" y2="70" stroke="#444" stroke-width="1"/>
+<line x1="80" y1="64" x2="80" y2="76" stroke="#444"/>
+<line x1="680" y1="64" x2="680" y2="76" stroke="#444"/>
+<text x="380" y="64" font-size="12" text-anchor="middle" fill="#444">10 m</text>
+<line x1="50" y1="100" x2="50" y2="580" stroke="#444" stroke-width="1"/>
+<line x1="44" y1="100" x2="56" y2="100" stroke="#444"/>
+<line x1="44" y1="580" x2="56" y2="580" stroke="#444"/>
+<text x="42" y="340" font-size="12" text-anchor="middle" fill="#444" transform="rotate(-90 42 340)">8 m</text>
+<polygon points="720,52 712,76 720,70 728,76" fill="#222"/>
+<text x="720" y="92" font-size="12" text-anchor="middle" fill="#222">N</text>
+<rect x="80" y="650" width="60" height="6" fill="#222" stroke="#222" stroke-width="1"/>
+<rect x="140" y="650" width="60" height="6" fill="#fff" stroke="#222" stroke-width="1"/>
+<rect x="200" y="650" width="60" height="6" fill="#222" stroke="#222" stroke-width="1"/>
+<rect x="260" y="650" width="60" height="6" fill="#fff" stroke="#222" stroke-width="1"/>
+<rect x="320" y="650" width="60" height="6" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="80" y="646" font-size="10" fill="#444">0</text>
+<text x="380" y="646" font-size="10" text-anchor="middle" fill="#444">5 m</text>
+</svg>

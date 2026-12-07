@@ -1,0 +1,21 @@
+@host = http://localhost:5200
+
+### Tools discovered from the MCP server
+GET {{host}}/api/tools
+
+### 1. First draft from a sketch description
+POST {{host}}/api/design
+Content-Type: application/json
+
+{
+  "prompt": "Casa térrea em terreno de 10 x 8 m. Sala de estar grande no canto noroeste com entrada pela fachada oeste. Cozinha e área de serviço ao lado da sala, na frente norte. Um corredor ligando a parte social aos quartos. Dois quartos e um banheiro social na parte sul."
+}
+
+### 2. Iterate on the same drawing (paste the sessionId from the previous answer)
+POST {{host}}/api/design
+Content-Type: application/json
+
+{
+  "sessionId": "PASTE_SESSION_ID",
+  "prompt": "Remove a parede entre a sala e a cozinha, quero cozinha integrada. E coloca uma janela maior no quarto 2."
+}

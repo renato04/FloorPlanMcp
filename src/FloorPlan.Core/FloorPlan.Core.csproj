@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Pure domain: no package references, so it can be reused by any host (MCP, API, tests). -->
+</Project>

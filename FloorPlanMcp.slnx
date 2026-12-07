@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FloorPlan.Core/FloorPlan.Core.csproj" />
+    <Project Path="src/FloorPlan.Host/FloorPlan.Host.csproj" />
+    <Project Path="src/FloorPlan.McpServer/FloorPlan.McpServer.csproj" />
+  </Folder>
+</Solution>
